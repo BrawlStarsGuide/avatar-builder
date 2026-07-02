@@ -1,0 +1,1 @@
+document.getElementById('gen').onclick=()=>{const s=style.value,h=hair.value,o=outfit.value;result.innerHTML=`<h2>✨ Avatar Ready</h2><p><b>Style:</b> ${s}<br><b>Hair:</b> ${h}<br><b>Outfit:</b> ${o}</p><div style='font-size:64px'>🦸</div>`}

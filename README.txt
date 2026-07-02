@@ -1,0 +1,1 @@
+Open index.html locally or upload all files to GitHub Pages.
